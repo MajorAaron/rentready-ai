@@ -1,0 +1,16 @@
+{
+  "name": "rentready-ai",
+  "version": "1.0.0",
+  "description": "AI-Powered Security Deposit Protection & Recovery Tool",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'Static site - no build needed'",
+    "deploy": "netlify deploy --prod --dir=public"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.14.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
